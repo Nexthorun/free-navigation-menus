@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Nexthorun — Free responsive navigation menus</title>
+<desc id="desc">Dark navy banner with turquoise accents and a conceptual desktop and mobile navigation illustration.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#1c3243"/></linearGradient></defs>
+<rect width="1200" height="400" rx="24" fill="url(#bg)"/>
+<rect x="55" y="56" width="55" height="5" rx="2.5" fill="#40dfc1"/>
+<g font-family="Arial, sans-serif"><text x="55" y="94" font-size="19" font-weight="700" letter-spacing="5" fill="#40dfc1">NEXTHORUN</text>
+<text x="55" y="170" font-size="53" font-weight="700" fill="#f8fafc">Free responsive</text>
+<text x="55" y="231" font-size="53" font-weight="700" fill="#f8fafc">navigation menus</text>
+<text x="57" y="286" font-size="24" fill="#b7cbd8">HTML · CSS · JavaScript</text>
+<text x="57" y="342" font-size="19" fill="#40dfc1">nexthorun.com</text></g>
+<g transform="translate(770 87)"><rect width="365" height="205" rx="15" fill="#0f172a" stroke="#5b7584" stroke-width="2"/>
+<rect x="13" y="14" width="339" height="43" rx="7" fill="#25394a"/><rect x="25" y="28" width="53" height="14" rx="5" fill="#40dfc1"/>
+<g fill="#9eb6c6"><rect x="175" y="30" width="35" height="9" rx="4"/><rect x="221" y="30" width="35" height="9" rx="4"/><rect x="267" y="30" width="35" height="9" rx="4"/></g>
+<rect x="25" y="79" width="160" height="17" rx="5" fill="#e0edf5"/><rect x="25" y="110" width="120" height="8" rx="4" fill="#688395"/><rect x="25" y="129" width="142" height="8" rx="4" fill="#688395"/><rect x="25" y="155" width="92" height="25" rx="7" fill="#40dfc1"/>
+<rect x="205" y="79" width="128" height="101" rx="10" fill="#203b48"/>
+<rect x="270" y="101" width="105" height="183" rx="15" fill="#142638" stroke="#40dfc1" stroke-width="2"/><rect x="279" y="117" width="87" height="30" rx="6" fill="#2b4655"/>
+<path d="M345 126h11m-11 5h11m-11 5h11" stroke="#e0edf5" stroke-width="2" stroke-linecap="round"/>
+<g fill="#91a9b8"><rect x="289" y="163" width="59" height="8" rx="4"/><rect x="289" y="186" width="50" height="8" rx="4"/><rect x="289" y="209" width="59" height="8" rx="4"/></g><rect x="289" y="239" width="58" height="20" rx="6" fill="#40dfc1"/></g>
+</svg>
